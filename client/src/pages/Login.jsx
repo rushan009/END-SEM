@@ -1,7 +1,6 @@
 import Logo from "../components/ui/Logo";
-import { RoleToggle } from "../components/auth/RoleToggle";
 import { InputField } from "../components/auth/InputField";
-import { LicenseUpload } from "../components/auth/LicenseUpload";
+// import { LicenseUpload } from "../components/auth/LicenseUpload";
 import { SubmitButton } from "../components/auth/SubmitButton";
 import { SignupLink } from "../components/auth/SignupLink";
 import { useLogin } from "../hooks/useLogin";

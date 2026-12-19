@@ -1,0 +1,54 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 72px;
+  padding: 80px 24px 88px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.heading {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  color: var(--qure-text);
+}
+
+.accent {
+  color: var(--qure-accent);
+  display: block;
+}
+
+.subtitle {
+  margin-top: 24px;
+  font-size: 1.125rem;
+  color: var(--qure-muted);
+  line-height: 1.65;
+  max-width: 540px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 56px 20px 64px;
+  }
+  .hero > div:last-child { align-self: center; }
+  .heading { font-size: clamp(2.25rem, 10vw, 3rem); }
+  .subtitle { max-width: 100%; font-size: 1rem; }
+}

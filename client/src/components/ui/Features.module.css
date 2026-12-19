@@ -1,0 +1,38 @@
+.section {
+  background: var(--qure-surface);
+  padding: 72px 24px;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin: 0 auto 36px;
+  max-width: 620px;
+}
+
+.title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 600;
+  color: var(--qure-text);
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: var(--qure-muted);
+  font-size: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 48px;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 56px 20px; }
+  .grid { grid-template-columns: 1fr; column-gap: 0; }
+}

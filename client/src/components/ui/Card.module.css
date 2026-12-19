@@ -1,0 +1,15 @@
+.card {
+  background: var(--qure-surface);
+  border-radius: var(--qure-radius);
+  border: 1px solid var(--qure-border);
+  padding: 24px;
+}
+
+.hoverable {
+  transition: border-color 0.15s ease;
+  cursor: default;
+}
+
+.hoverable:hover {
+  border-color: var(--qure-accent);
+}

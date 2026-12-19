@@ -1,0 +1,26 @@
+.card {
+  padding: 24px 0;
+  border-top: 1px solid var(--qure-border);
+}
+
+.iconWrap {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--qure-text);
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--qure-muted);
+  line-height: 1.65;
+}

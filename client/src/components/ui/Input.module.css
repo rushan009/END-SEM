@@ -1,0 +1,53 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--qure-muted);
+  pointer-events: none;
+}
+
+.iconTop {
+  top: 14px;
+  transform: none;
+}
+
+.input {
+  width: 100%;
+  background: var(--qure-surface);
+  border: 1px solid var(--qure-border);
+  border-radius: var(--qure-radius);
+  padding: 10px 12px 10px 40px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--qure-text);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  display: block;
+}
+
+.input:focus-visible {
+  border-color: var(--qure-accent);
+  box-shadow: 0 0 0 2px rgb(15 118 110 / 20%);
+}
+
+.input::placeholder {
+  color: var(--qure-neutral-mid);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+  padding-top: 12px;
+  line-height: 1.6;
+}

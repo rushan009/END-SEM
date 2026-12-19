@@ -1,0 +1,32 @@
+.stat {
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.stat + .stat {
+  border-left: 1px solid var(--qure-border);
+}
+
+.value {
+  color: var(--qure-accent);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.label {
+  margin-top: 6px;
+  color: var(--qure-muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 480px) {
+  .stat {
+    padding: 16px 8px;
+  }
+
+  .stat + .stat {
+    border-left: 0;
+    border-top: 1px solid var(--qure-border);
+  }
+}
