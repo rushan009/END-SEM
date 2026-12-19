@@ -8,9 +8,9 @@ import { useLogin } from "../hooks/useLogin";
 
 import React from 'react'
 
-export const Login = ({setToast}) => {
+export const Login = ({setToast}) => {    //destructuring
   const {formData, handleChange, handleSubmit, loading} = useLogin(setToast);
-
+// object destructuring 
   return (
      <div className="min-h-screen bg-[#f8fafc] flex flex-col">
          <header className="px-5 py-4 sm:px-8">
