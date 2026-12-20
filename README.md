@@ -1,6 +1,9 @@
 Qure – QR-Based Medical Record Access and Accident Alert System
 
-Qure is a web-based healthcare system that allows patients to store their medical information digitally and access it through a unique QR code. Doctors can scan the QR code to view medical records based on their verification status. The system also detects possible accidents using smartphone motion sensors and automatically sends an emergency alert with the patient's location to their emergency contacts.
+
+Qure is a web-based healthcare system that allows patients to store their medical information digitally and access it through a unique QR code.
+Doctors can scan the QR code to view medical records based on their verification status. 
+The system also detects possible accidents using smartphone motion sensors and automatically sends an emergency alert with the patient's location to their emergency contacts.
 
 Programming Languages Used
 
